@@ -1,0 +1,55 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Identificação</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div class="card-container">
+    <ion-card class="id-card">
+      <div class="card-header-bg">
+        <ion-card-header>
+          <ion-card-title>UNISUAM</ion-card-title>
+          <ion-card-subtitle>Centro Universitário Augusto Motta</ion-card-subtitle>
+        </ion-card-header>
+      </div>
+
+      <ion-card-content>
+        <div class="photo-container">
+          <img src="assets/foto.png" alt="Foto do Aluno" class="student-photo" />
+        </div>
+
+        <div class="info-section">
+          <div class="info-item">
+            <ion-icon name="person-outline"></ion-icon>
+            <div>
+              <span class="label">Nome</span>
+              <span class="value">Henrique Barros Bastos</span>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <ion-icon name="school-outline"></ion-icon>
+            <div>
+              <span class="label">Turma / Unidade / Turno</span>
+              <span class="value">ADS0301M · CG · Manhã</span>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <ion-icon name="key-outline"></ion-icon>
+            <div>
+              <span class="label">Palavra-chave</span>
+              <span class="value keyword">PALAVRA-CHAVE</span>
+            </div>
+          </div>
+        </div>
+
+        <ion-button expand="block" class="nav-button" routerLink="/color-change">
+          <ion-icon name="color-palette-outline" slot="start"></ion-icon>
+          Ir para Color Change
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+  </div>
+</ion-content>

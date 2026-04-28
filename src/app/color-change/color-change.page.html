@@ -1,0 +1,81 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home" text="Voltar"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Color Change</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [style.--background]="bgColor" class="ion-padding">
+  <div class="ranges-container">
+
+    <div class="range-row">
+      <span class="range-label red">R</span>
+      <ion-range
+        min="0" max="255" step="1"
+        [(ngModel)]="red"
+        color="danger"
+        class="color-range">
+      </ion-range>
+      <span class="range-value">{{ red }}</span>
+    </div>
+
+    <div class="range-row">
+      <span class="range-label green">G</span>
+      <ion-range
+        min="0" max="255" step="1"
+        [(ngModel)]="green"
+        color="success"
+        class="color-range">
+      </ion-range>
+      <span class="range-value">{{ green }}</span>
+    </div>
+
+    <div class="range-row">
+      <span class="range-label blue">B</span>
+      <ion-range
+        min="0" max="255" step="1"
+        [(ngModel)]="blue"
+        color="primary"
+        class="color-range">
+      </ion-range>
+      <span class="range-value">{{ blue }}</span>
+    </div>
+
+  </div>
+
+  <div class="buttons-container">
+    <ion-button
+      expand="block"
+      class="btn-color"
+      [style.--background]="btnColor"
+      (click)="applyButtonColor()">
+      Botão 1 — Mudar cor do botão
+    </ion-button>
+
+    <ion-button
+      expand="block"
+      color="secondary"
+      class="btn-bg"
+      (click)="applyBgColor()">
+      Botão 2 — Mudar cor do fundo
+    </ion-button>
+
+    <ion-button
+      expand="block"
+      fill="outline"
+      color="medium"
+      class="btn-back"
+      routerLink="/home">
+      <ion-icon name="arrow-back-outline" slot="start"></ion-icon>
+      Botão 3 — Voltar para Home
+    </ion-button>
+  </div>
+
+  <div class="color-preview" [style.background]="previewColor">
+    <span>Cor selecionada</span>
+    <span class="hex-value">{{ previewColor }}</span>
+  </div>
+
+</ion-content>
